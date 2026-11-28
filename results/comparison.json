@@ -1,0 +1,63 @@
+{
+  "dataset": "IEEE + supplementary training; fixed IEEE 70 test",
+  "objective": "mean macro F1 in five grouped validation folds",
+  "metrics": {
+    "default_svm": {
+      "primary_mean": 0.8079501818632252,
+      "primary_std": 0.0,
+      "evaluations_mean": 0.0
+    },
+    "iplo_asr": {
+      "primary_mean": 0.7903957199727828,
+      "primary_std": 0.008116026754746012,
+      "evaluations_mean": 600.0
+    },
+    "iplo_sr": {
+      "primary_mean": 0.7894554088219453,
+      "primary_std": 0.009122045426847329,
+      "evaluations_mean": 600.0
+    },
+    "iplo_as": {
+      "primary_mean": 0.787983290633378,
+      "primary_std": 0.011721581908331438,
+      "evaluations_mean": 600.0
+    },
+    "plo": {
+      "primary_mean": 0.7793736268866166,
+      "primary_std": 0.016604823221396146,
+      "evaluations_mean": 600.0
+    }
+  },
+  "paired": {
+    "default_svm": {
+      "oriented_mean_difference": -0.01755446189044252,
+      "difference_ci_low": -0.02226363644394673,
+      "difference_ci_high": -0.012822436975088735,
+      "wilcoxon_p": 0.001953125
+    },
+    "iplo_as": {
+      "oriented_mean_difference": 0.0024124293394047645,
+      "difference_ci_low": -0.0029662491504596432,
+      "difference_ci_high": 0.008423966952766317,
+      "wilcoxon_p": 0.3125
+    },
+    "iplo_sr": {
+      "oriented_mean_difference": 0.0009403111508374584,
+      "difference_ci_low": -0.004243568736331887,
+      "difference_ci_high": 0.00668495247442612,
+      "wilcoxon_p": 0.4375
+    },
+    "plo": {
+      "oriented_mean_difference": 0.011022093086166262,
+      "difference_ci_low": 0.0007379411841654359,
+      "difference_ci_high": 0.023237736454155236,
+      "wilcoxon_p": 0.078125
+    }
+  },
+  "rescue_activity": {
+    "runs_with_rescue": 9.0,
+    "mean_rescues": 2.4,
+    "max_rescues": 4.0,
+    "mean_effective_step": 0.13255048524154117
+  }
+}
