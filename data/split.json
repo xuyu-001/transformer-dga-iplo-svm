@@ -1,0 +1,73 @@
+{
+  "class_names": {
+    "0": "Normal",
+    "1": "PD",
+    "2": "D1",
+    "3": "D2",
+    "4": "T_lowmid",
+    "5": "T3"
+  },
+  "existing_7_to_6": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 4,
+    "6": 5
+  },
+  "rows": {
+    "ieee582": 582,
+    "gitee437": 437,
+    "combined1019": 1019,
+    "ieee70": 70
+  },
+  "class_counts": {
+    "ieee582": {
+      "T_lowmid": 141,
+      "D2": 132,
+      "T3": 89,
+      "Normal": 85,
+      "D1": 76,
+      "PD": 59
+    },
+    "gitee437": {
+      "T_lowmid": 102,
+      "T3": 81,
+      "PD": 76,
+      "D2": 73,
+      "Normal": 62,
+      "D1": 43
+    },
+    "combined1019": {
+      "T_lowmid": 243,
+      "D2": 205,
+      "T3": 170,
+      "Normal": 147,
+      "PD": 135,
+      "D1": 119
+    },
+    "ieee70": {
+      "T_lowmid": 20,
+      "PD": 10,
+      "D1": 10,
+      "D2": 10,
+      "T3": 10,
+      "Normal": 10
+    }
+  },
+  "overlap_unique_vectors": {
+    "ieee582_gitee437_unique_vectors": 0,
+    "ieee582_ieee70_unique_vectors": 1,
+    "gitee437_ieee70_unique_vectors": 0
+  },
+  "hashes": {
+    "train_combined1019_6class.csv": "1dc0ce106a8742bb699439bd56bc45b7d99929a051158dcc403bb382eac16a97",
+    "test_ieee70_6class.csv": "cfe18f55350a0153c561809ff72a8615e5579a4d69e39820499f342f0d3e7cce"
+  },
+  "caveat": [
+    "Gitee437 has unverified provenance and is not an official benchmark.",
+    "The IEEE70 test set was used in earlier exploratory runs and is not a blind test.",
+    "T1 and T2 are merged into T_lowmid in this six-class experiment."
+  ]
+}
