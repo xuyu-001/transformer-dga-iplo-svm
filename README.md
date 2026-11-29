@@ -1,4 +1,4 @@
-# 变压器油色谱故障诊断 · IPLO-ASR–SVM
+# transformer-dga-iplo-svm（极光优化变压器故障诊断）
 
 给定五种溶解气体的浓度，模型区分正常、局部放电、低能放电、高能放电、中低温过热和高温过热。这个项目考察一个具体问题：在样本有限、重复测量可能出现的情况下，如何为 RBF-SVM 选择正则参数和核宽度。
 
@@ -57,3 +57,10 @@ python run.py --train train.csv --test test.csv --seed 11
 ---
 
 **分享缘起**　代码编写、实验运行和结果整理主要由 AI 完成。出于个人兴趣把过程留下来，希望能给用小样本做诊断类毕业设计的人一个可复核的起点。
+
+## 发布下载
+
+当前整理版提供完整代码包、仓库内随附的模型与结果，以及 SHA256 校验文件。
+
+- [GitHub Releases](https://github.com/xuyu-001/transformer-dga-iplo-svm/releases)
+- [自建 Git Releases](https://git.xuyu001.work/xuyu/transformer-dga-iplo-svm/releases)
